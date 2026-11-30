@@ -22,16 +22,16 @@ Full résumé: [https://elioseverojunior.github.io](https://elioseverojunior.git
 
 ## Open source
 
-Published libraries and providers, 74,581 downloads combined.
+Published libraries and providers, 79,046 downloads combined.
 
 | Project | What it does | Downloads |
 | --- | --- | --- |
-| [rust-yaml](https://crates.io/crates/rust-yaml) | Fast, safe YAML 1.2 library for Rust | 66,719 |
-| [terraform-provider-strcase](https://registry.terraform.io/providers/elioseverojunior/strcase) | String case conversion functions for Terraform | 4,021 |
-| [terraform-provider-kind](https://registry.terraform.io/providers/elioseverojunior/kind) | Ephemeral Kubernetes-in-Docker clusters for CI and local test harnesses | 1,099 |
-| [terraform-provider-docker](https://registry.terraform.io/providers/elioseverojunior/docker) | Declarative container lifecycle and image resources | 843 |
-| [terraform-provider-dnsmasq](https://registry.terraform.io/providers/elioetibr/dnsmasq) | Local DNS record management as infrastructure as code | 581 |
-| [terraform-provider-sops](https://registry.terraform.io/providers/elioetibr/sops) | Native decryption of SOPS-managed secrets inside Terraform plans | 1,318 |
+| [rust-yaml](https://crates.io/crates/rust-yaml) | Fast, safe YAML 1.2 library for Rust | 71,110 |
+| [terraform-provider-strcase](https://registry.terraform.io/providers/elioseverojunior/strcase) | String case conversion functions for Terraform | 4,026 |
+| [terraform-provider-kind](https://registry.terraform.io/providers/elioseverojunior/kind) | Ephemeral Kubernetes-in-Docker clusters for CI and local test harnesses | 1,115 |
+| [terraform-provider-docker](https://registry.terraform.io/providers/elioseverojunior/docker) | Declarative container lifecycle and image resources | 848 |
+| [terraform-provider-dnsmasq](https://registry.terraform.io/providers/elioetibr/dnsmasq) | Local DNS record management as infrastructure as code | 595 |
+| [terraform-provider-sops](https://registry.terraform.io/providers/elioetibr/sops) | Native decryption of SOPS-managed secrets inside Terraform plans | 1,352 |
 
 Recently shipped: **comply** — REUSE/SPDX compliance tooling for Rust (July 2026). Crates: [comply](https://crates.io/crates/comply), [comply-cli](https://crates.io/crates/comply-cli). Source: [elioseverojunior/comply](https://github.com/elioseverojunior/comply).
 
